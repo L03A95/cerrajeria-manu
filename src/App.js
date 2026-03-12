@@ -1,4 +1,3 @@
-import { useState } from "react";
 import './App.css';  // Si existe, o quítalo si no
 import logo from "./files/logo_115x115.png"
 import llave from "./files/clave.png"
@@ -14,7 +13,7 @@ const CampeCellLanding = () => {
           <div className="flex items-center">
             
             <div className="w-14 h-14 rounded-xl bg-[#0E1414] flex items-center justify-center mr-3">
-               <img src={logo} className="p-1"/>
+               <img src={logo} className="p-1" alt="logo"/>
             </div>
             <h1 className="text-xl font-extrabold text-[#0E1414]">Cerrajeria Manu</h1>
           </div>
@@ -35,7 +34,7 @@ const CampeCellLanding = () => {
               <a href="https://wa.me/5491162390538" target="_blank" className="text-[#0E1414]">Contactar Ahora</a>
             </button> */}
             <button className="border-2 border-[#FFCB04] text-[#FFCB04] px-8 py-3 rounded-lg font-semibold hover:bg-[#FFCB04] hover:text-white transition-colors">
-              <a href="https://wa.me/5491162390538" target="_blank">Contactar Ahora</a> 
+              <a href="https://wa.me/5491162390538" target="_blank" rel="noreferrer">Contactar Ahora</a> 
             </button>
           </div>
         </div>
@@ -145,9 +144,9 @@ const CampeCellLanding = () => {
               <h3 className="text-lg font-extrabold text-[#FFCB04]">Cerrajeria Manu</h3>
             </div>
             <div className="flex space-x-6">
-              <a href="https://www.facebook.com/share/18VeExgpMN/" target="_blank" className="text-gray-300 hover:text-[#FFCB04] transition-colors">Facebook</a>
-              <a href="https://www.instagram.com/cerrajeromanu" target="_blank" className="text-gray-300 hover:text-[#FFCB04] transition-colors">Instagram</a>
-              <a href="https://wa.me/5491162390538" target="_blank" className="text-gray-300 hover:text-[#FFCB04] transition-colors">WhatsApp</a>
+              <a href="https://www.facebook.com/share/18VeExgpMN/" target="_blank" rel="noreferrer" className="text-gray-300 hover:text-[#FFCB04] transition-colors">Facebook</a>
+              <a href="https://www.instagram.com/cerrajeromanu" target="_blank" rel="noreferrer" className="text-gray-300 hover:text-[#FFCB04] transition-colors">Instagram</a>
+              <a href="https://wa.me/5491162390538" target="_blank" rel="noreferrer" className="text-gray-300 hover:text-[#FFCB04] transition-colors">WhatsApp</a>
             </div>
           </div>
           <div className="border-t border-[#FFCB04]/20 mt-6 pt-6 text-center">
