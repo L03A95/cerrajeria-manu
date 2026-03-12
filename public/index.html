@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">  <!-- Cambiado a español para SEO local -->
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/x-icon" href="%PUBLIC_URL%/favicon.ico" />  <!-- Favicon: Sugiero reemplazar con tu logo en ICO/PNG -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#C29D52" />  <!-- Tu color dorado principal para la barra de navegador móvil -->
+    
+    <!-- Meta Tags para SEO Básico -->
+    <title>Cerrajeria Manu - Soluciones rapidas y seguras las 24 horas</title>  <!-- Title optimizado: Incluye palabras clave, <60 chars -->
+    <meta name="description" content="Cerrajeria Manu: Expertos en cerrajeria, aperturas y soluciones rapidas las 24 horas" />  <!-- Descripción atractiva con CTA, <160 chars -->
+    <meta name="keywords" content="cerrajeria, aperturas, instalaciones, apertuas de autos, aperturas de cajas fuertes, cerrajeria automotriz, cerrajeria comercial, apertura de puertas" />  <!-- Palabras clave principales (no prioritario, pero ayuda) -->
+    <meta name="author" content="CerrajeriaManu" />
+    <meta name="robots" content="index, follow" />  <!-- Permite indexación y seguimiento por bots -->
+    <link rel="canonical" href="https://www.campecell.com/" />  <!-- URL canónica: Cambia por tu dominio real para evitar duplicados -->
+    
+    <!-- Open Graph Tags para Redes Sociales (Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="Cerrajeria Manu - Expertos en cerrajeria, aperturas y soluciones rapidas las 24 horas" />
+    <meta property="og:description" content="Cerrajeria Manu: Tu cerrajero de calidad y confianza. Visítanos en Tortuguitas." />
+    <meta property="og:image" content="%PUBLIC_URL%/og-image.jpg" />  <!-- Imagen para compartir: 1200x630px, agrega esta imagen en public/ -->
+    <meta property="og:url" content="https://www.campecell.com/" />  <!-- Tu URL real -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CerrajeriaManu" />
+    
+    <!-- Apple Touch Icon y Manifest (para PWA) -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <!-- Preload para Fuentes e Imágenes Críticas (mejora velocidad y SEO Core Web Vitals) -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap"></noscript>
+    <!-- Agrega preload para tu logo o hero image si tienes: <link rel="preload" href="%PUBLIC_URL%/hero-image.jpg" as="image" /> -->
+    
+    <!-- Datos Estructurados JSON-LD para Negocio Local (Schema.org - Mejora rich snippets en Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "CerrajeriaManu",
+      "description": "Servicio de cerrajeria y aperturas",
+      "url": "https://www.campecell.com/",
+      "telephone": "+54-11 6239 0538", 
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Principal #123",
+        "addressLocality": "Tortuguitas",
+        "addressRegion": "Buenos Aires",
+        "postalCode": "1615",
+        "addressCountry": "AR"
+      },
+      "openingHours": "Mo-Su 00:00-00:00",  <!-- Horario de tu negocio -->
+      "priceRange": "$$",  <!-- $ para económico, $$ para medio -->
+      "image": "%PUBLIC_URL%/logo.jpg",  <!-- Logo para schema -->
+      "sameAs": [
+        "https://www.facebook.com/share/18VeExgpMN/",
+        "https://www.instagram.com/cerrajeromanu"
+      ]  <!-- Tus redes sociales -->
+    }
+    </script>
+    
+    <!-- Analytics (opcional: Agrega Google Analytics aquí para tracking) -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID');
+    </script> -->
+  </head>
+  <body>
+    <noscript>Aquí va el mensaje si JavaScript está deshabilitado: Necesitas habilitar JavaScript para ver esta página. <a href="tel:+12345678900">Llámanos directamente</a>.</noscript>  <!-- Mensaje en español con CTA -->
+    <div id="root"></div>
+    <!-- Este HTML es un template. El build de React inyectará el JS aquí. -->
+  </body>
+</html>
